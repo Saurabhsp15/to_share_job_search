@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Keep personal resume/data out of git if you commit locally
+workspace/profile/*.pdf
+workspace/profile/candidate_profile.md
+workspace/profile/email_template.md
+workspace/digests/*.md
+workspace/drafts/*.md

@@ -1,0 +1,7 @@
+{
+  "name": "daily-job-search",
+  "description": "Universal daily 8:00 AM job search automation using direct-portal-jobs skill",
+  "schedule": "CRON_TZ=Asia/Kolkata 0 8 * * *",
+  "enabled": false,
+  "prompt": "Follow the direct-portal-jobs skill (~/.gemini/config/skills/direct-portal-jobs/SKILL.md) using the user's ~/.gemini/antigravity/scratch/job-search/profile/candidate_profile.md (30-minute hard limit). Deduplicate strictly against all trackers, save new direct portal links to tracker/direct_company_portals.md and digests/YYYY-MM-DD.md, create or update today's Google Sheet `Job Search - YYYY-MM-DD`, create Gmail drafts with the configured resume PDF only if a recruiter email is found and not already drafted/sent (never auto-send), and summarize the Google Sheet URL and top fresh roles."
+}
